@@ -1,0 +1,75 @@
+body{
+    background-color: white;
+    color: black;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+div{
+    position: relative;
+    width: 1000%;
+    height: 200px;
+    border: 2px,solid;
+    background-color: blue;
+    color: black;
+    display: flex;
+    
+
+}
+img{
+    height: 200px;
+    width: 200px;
+    border: 2px,solid;
+    
+}
+img:hover{
+    color:red;
+    cursor: pointer;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    gap: 40%;
+    justify-content: space-evenly;
+    padding: 50px;
+}
+nav:hover{
+    cursor: pointer;
+    color: blue;
+}
+.one{
+    height: 500px;
+    width: 500px;
+    border: 2px,solid;
+    border-color: black;
+    margin-top: 30px;
+    margin-left: 20px;
+    padding: 10px;
+    
+}
+.two{
+    background-color: white;
+    display: flex;
+    align-items: center;
+}
+p{
+    justify-items: end;
+    color: black;
+    position: relative ;
+    display: flex;
+    height: 500px;
+    width:1000px;
+    margin-left:600px;
+    margin-bottom:700px;
+    font-size: 30px;
+    
+
+}
+.end{
+    background-color: blue;
+    height: 50px;
+    width:2000px;
+
+}
+.three{
+    background-color: blue;
+    color: black;
+}
